@@ -1,0 +1,16 @@
+{
+  "name": "golds-gym-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gold's Gym membership, attendance, and payments management system.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
