@@ -206,8 +206,7 @@ async function session() {
   const email = emailOf(account.email);
   const users = await rows("users");
   let user = users.find((item) => item.id === account.uid) || users.find((item) => emailOf(item.email) === email);
-  const ownerEmails = ["haidy.hsh.17@gmail.com", "omar8906mahmoud@gmail.com"];
-  if (!user && (users.length === 0 || ownerEmails.includes(email))) {
+  if (!user && (users.length === 0 || email === "haidy.hsh.17@gmail.com")) {
     user = {
       id: account.uid,
       name: account.displayName || email.split("@")[0] || "Owner",
@@ -227,7 +226,7 @@ async function session() {
     };
     await put("users", user.id, user);
   }
-  if (ownerEmails.includes(email) && user && user.role !== "admin") {
+  if (email === "haidy.hsh.17@gmail.com" && user && user.role !== "admin") {
     user.role = "admin";
     user.active = true;
     await put("users", user.id, user);

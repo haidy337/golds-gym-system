@@ -24,8 +24,8 @@
    - تعديل إعدادات النظام (اسم الجيم، السماح بتكرار الحضور اليومي).
 
 ### روابط المشروع المنشور
-- **الرابط المباشر على Firebase Hosting:** `https://golds-gym-desk-app.web.app`
-- **رابط لوحة الإدارة مباشرةً:** `https://golds-gym-desk-app.web.app/admin.html`
+- **الرابط المباشر على Firebase Hosting:** `https://smart-gym-19d02.web.app`
+- **رابط لوحة الإدارة مباشرةً:** `https://smart-gym-19d02.web.app/admin.html`
 - **مستودع الكود على GitHub:** `https://github.com/haidy337/golds-gym-system`
 
 > **لماذا تم إلغاء التعرف على الوجه (Face ID)؟**
@@ -53,7 +53,7 @@ Golds Gym System/
 │   ├── firebase.js                # التحقق من توكن Firebase JWT والاتصال بـ Firestore REST API
 │   └── store.js                   # دوال مساعدة للتواريخ، توليد المعرفات، وحساب حالة الاشتراك
 ├── firebase.json                  # إعدادات Firebase Hosting وFirestore Rules
-├── .firebaserc                    # ربط المشروع بمعرّف مشروع Firebase (golds-gym-desk-app)
+├── .firebaserc                    # ربط المشروع بمعرّف مشروع Firebase (smart-gym-19d02)
 ├── firestore.rules                # قواعد أمان قاعدة بيانات Cloud Firestore
 ├── firebase-config.json           # مفاتيح ربط تطبيق الويب مع Firebase
 ├── package.json                   # تعريف المشروع واعتمادية Express وأمر التشغيل
